@@ -9,6 +9,8 @@ I was responsible for:
 - Saving and loading stats (Convex DB)
 - Game logic on frontend
 
+Find it [here!] (https://binary-game-vercel.app)
+
 ## Skills
 - HTML/CSS
 - Javascript/Typescript
