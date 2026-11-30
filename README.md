@@ -10,6 +10,7 @@ I was responsible for:
 - Logins (using Google OAuth)
 - Saving and loading stats (Convex DB)
 - Game logic on frontend
+- Multiplayer (which is why Convex was used - simplifying websockets)
 
 Find it [here!](https://binary-game-dd.vercel.app/)
 
