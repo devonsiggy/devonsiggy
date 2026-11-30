@@ -19,5 +19,7 @@ Find it [here!](https://binary-game-dd.vercel.app/)
 - Angular (As you read this, I am learning. Unless I'm asleep)
 - Python
 - Lua (although not as well)
+- REST API development
+- Experience with NOSQL database
 
-I am more experienced in backend development (serverless API + noSQL DB) although I am learning frontend
+Still looking for an excuse to learn server / cloud hosted development (no budget for renting hardware yet)
