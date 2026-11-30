@@ -1,16 +1,19 @@
-## Hi there 👋
+# Devon Siguenza
 
-<!--
-**devonsiggy/devonsiggy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Projects
 
-Here are some ideas to get you started:
+### Binary Game 
+A web game where you are given an 8 bit binary number, and you have to flip each bit to match the given denary number. Inspired by Cisco's.
+I was responsible for:
+- Logins (using Google OAuth)
+- Saving and loading stats (Convex DB)
+- Game logic on frontend
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+- HTML/CSS
+- Javascript/Typescript
+- Angular (As you read this, I am learning. Unless I'm asleep)
+- Python
+- Lua (although not as well)
+
+I am more experienced in backend development (serverless API + noSQL DB) although I am learning frontend
