@@ -1,5 +1,7 @@
 # Devon Siguenza
 
+Aspiring full stack (?) developer
+
 ## Projects
 
 ### Binary Game 
